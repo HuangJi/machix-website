@@ -1,0 +1,26 @@
+[
+  {
+    "backgroundImage": "/images/hero/slide-1.svg",
+    "title": "The Shadow of Time",
+    "subtitle": "In Theaters August 2025",
+    "ctaPrimary": { "label": "LEARN MORE", "href": "/en/films/the-shadow-of-time" },
+    "ctaSecondary": { "label": "WATCH TRAILER", "href": "https://www.youtube.com/watch?v=dQw4w9WgXcQ" },
+    "order": 1
+  },
+  {
+    "backgroundImage": "/images/hero/slide-2.svg",
+    "title": "Crimson Peak",
+    "subtitle": "Coming October 2025",
+    "ctaPrimary": { "label": "LEARN MORE", "href": "/en/films/crimson-peak" },
+    "ctaSecondary": { "label": "WATCH TRAILER", "href": "https://www.youtube.com/watch?v=dQw4w9WgXcQ" },
+    "order": 2
+  },
+  {
+    "backgroundImage": "/images/hero/slide-3.svg",
+    "title": "Midnight City",
+    "subtitle": "Now Streaming on Netflix",
+    "ctaPrimary": { "label": "LEARN MORE", "href": "/en/series/midnight-city" },
+    "ctaSecondary": { "label": "WATCH TRAILER", "href": "https://www.youtube.com/watch?v=dQw4w9WgXcQ" },
+    "order": 3
+  }
+]

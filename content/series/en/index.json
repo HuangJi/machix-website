@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "midnight-city",
+    "title": "Midnight City",
+    "tagline": "When night falls, truth emerges",
+    "synopsis": "On the late-night streets of Taipei, a group of marginalized individuals struggle to survive in the city's dark corners. A detective, a bar owner, a late-night taxi driver — their fates converge on one stormy night, revealing the deepest scars of the city.",
+    "posterImage": "/images/series/midnight-city/poster.svg",
+    "heroImage": "/images/series/midnight-city/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "TV-MA",
+    "genre": ["Crime", "Drama"],
+    "premiereDate": "2025-03-01",
+    "network": "Netflix",
+    "seasons": 2,
+    "episodes": 16,
+    "cast": [
+      { "name": "Meiling Chen", "role": "Detective Fang", "talentSlug": "chen-meiling" },
+      { "name": "Xinyi Lin", "role": "Bar Owner", "talentSlug": "lin-xinyi" }
+    ],
+    "featured": true,
+    "order": 1,
+    "status": "airing"
+  },
+  {
+    "slug": "the-heirs",
+    "title": "The Heirs",
+    "tagline": "The price of power",
+    "synopsis": "The founder of Taiwan's largest conglomerate suddenly passes away, leaving behind a vast business empire. Three heirs with vastly different personalities compete for control, each hiding secrets in a dual battleground of business and romance.",
+    "posterImage": "/images/series/the-heirs/poster.svg",
+    "heroImage": "/images/series/the-heirs/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "TV-14",
+    "genre": ["Business", "Family"],
+    "premiereDate": "2025-07-15",
+    "network": "Disney+",
+    "seasons": 1,
+    "episodes": 10,
+    "cast": [
+      { "name": "Kevin Zhang", "role": "Eldest Son" }
+    ],
+    "featured": true,
+    "order": 2,
+    "status": "upcoming"
+  },
+  {
+    "slug": "ghost-detective",
+    "title": "Ghost Detective",
+    "tagline": "What you see isn't always the truth",
+    "synopsis": "A private detective who can see ghosts takes on cases the police can't solve. Behind every case is a spirit unwilling to move on, and the detective must find the truth between the living and the dead.",
+    "posterImage": "/images/series/ghost-detective/poster.svg",
+    "heroImage": "/images/series/ghost-detective/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "TV-14",
+    "genre": ["Supernatural", "Mystery"],
+    "premiereDate": "2025-09-01",
+    "network": "HBO",
+    "seasons": 1,
+    "episodes": 8,
+    "cast": [
+      { "name": "Xinyi Lin", "role": "Detective Meng", "talentSlug": "lin-xinyi" }
+    ],
+    "featured": true,
+    "order": 3,
+    "status": "upcoming"
+  }
+]

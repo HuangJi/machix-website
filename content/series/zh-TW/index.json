@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "midnight-city",
+    "title": "午夜之城",
+    "tagline": "夜幕降臨，真相浮現",
+    "synopsis": "在台北的深夜街頭，一群邊緣人物各自在城市的暗角掙扎求生。刑警、酒吧老闆、深夜計程車司機——他們的命運在一個暴風雨的夜晚交匯，揭開這座城市最深的傷痕。",
+    "posterImage": "/images/series/midnight-city/poster.svg",
+    "heroImage": "/images/series/midnight-city/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "TV-MA",
+    "genre": ["犯罪", "劇情"],
+    "premiereDate": "2025-03-01",
+    "network": "Netflix",
+    "seasons": 2,
+    "episodes": 16,
+    "cast": [
+      { "name": "陳美玲", "role": "刑警小芳", "talentSlug": "chen-meiling" },
+      { "name": "林心怡", "role": "酒吧老闆娘", "talentSlug": "lin-xinyi" }
+    ],
+    "featured": true,
+    "order": 1,
+    "status": "airing"
+  },
+  {
+    "slug": "the-heirs",
+    "title": "繼承者們",
+    "tagline": "權力的代價",
+    "synopsis": "台灣最大企業集團的創辦人突然離世，留下龐大的商業帝國。三個性格迥異的繼承人為了集團控制權展開明爭暗鬥，在商場與情場的雙重戰場上，每個人都有不可告人的秘密。",
+    "posterImage": "/images/series/the-heirs/poster.svg",
+    "heroImage": "/images/series/the-heirs/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "TV-14",
+    "genre": ["商戰", "家庭"],
+    "premiereDate": "2025-07-15",
+    "network": "Disney+",
+    "seasons": 1,
+    "episodes": 10,
+    "cast": [
+      { "name": "張凱文", "role": "大少爺" }
+    ],
+    "featured": true,
+    "order": 2,
+    "status": "upcoming"
+  },
+  {
+    "slug": "ghost-detective",
+    "title": "鬼探",
+    "tagline": "看得見的不一定是真相",
+    "synopsis": "一個能看見鬼魂的私家偵探，專門接手警方無法解決的懸案。每一個案件背後都有一個不願離去的靈魂，而偵探必須在生者與亡者之間尋找真相。",
+    "posterImage": "/images/series/ghost-detective/poster.svg",
+    "heroImage": "/images/series/ghost-detective/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "TV-14",
+    "genre": ["靈異", "推理"],
+    "premiereDate": "2025-09-01",
+    "network": "HBO",
+    "seasons": 1,
+    "episodes": 8,
+    "cast": [
+      { "name": "林心怡", "role": "偵探小夢", "talentSlug": "lin-xinyi" }
+    ],
+    "featured": true,
+    "order": 3,
+    "status": "upcoming"
+  }
+]

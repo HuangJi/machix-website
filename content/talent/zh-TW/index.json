@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "lin-xinyi",
+    "name": "林心怡",
+    "nameEn": "Xinyi Lin",
+    "headshotImage": "/images/talent/lin-xinyi/headshot.svg",
+    "heroImage": "/images/talent/lin-xinyi/hero.svg",
+    "biography": "林心怡，1990年出生於台北，畢業於國立臺灣藝術大學戲劇系。以獨特的演技風格和深厚的角色刻畫能力聞名，曾多次獲得金鐘獎提名。擅長詮釋複雜的女性角色，從懸疑驚悚到溫馨劇情皆能完美駕馭。",
+    "height": "168cm",
+    "weight": "52kg",
+    "nationality": "台灣",
+    "birthDate": "1990-05-12",
+    "representativeWorks": [
+      { "title": "時光之影", "type": "film", "slug": "the-shadow-of-time", "year": "2025" },
+      { "title": "午夜之城", "type": "series", "slug": "midnight-city", "year": "2025" },
+      { "title": "鬼探", "type": "series", "slug": "ghost-detective", "year": "2025" }
+    ],
+    "galleryImages": [
+      "/images/talent/lin-xinyi/photo-1.svg",
+      "/images/talent/lin-xinyi/photo-2.svg",
+      "/images/talent/lin-xinyi/photo-3.svg"
+    ],
+    "socialMedia": {
+      "instagram": "https://instagram.com"
+    },
+    "featured": true,
+    "order": 1
+  },
+  {
+    "slug": "chen-meiling",
+    "name": "陳美玲",
+    "nameEn": "Meiling Chen",
+    "headshotImage": "/images/talent/chen-meiling/headshot.svg",
+    "heroImage": "/images/talent/chen-meiling/hero.svg",
+    "biography": "陳美玲，1988年出生於高雄，是台灣新生代最受矚目的實力派演員之一。曾於紐約李乢·史特拉斯伯格戲劇學院進修，歸國後以精湛演技橫掃各大影展。以敢於挑戰不同類型角色著稱，從動作片到文藝片皆有出色表現。",
+    "height": "165cm",
+    "weight": "50kg",
+    "nationality": "台灣",
+    "birthDate": "1988-11-23",
+    "representativeWorks": [
+      { "title": "血色山巔", "type": "film", "slug": "crimson-peak", "year": "2025" },
+      { "title": "午夜之城", "type": "series", "slug": "midnight-city", "year": "2025" }
+    ],
+    "galleryImages": [
+      "/images/talent/chen-meiling/photo-1.svg",
+      "/images/talent/chen-meiling/photo-2.svg"
+    ],
+    "socialMedia": {
+      "instagram": "https://instagram.com"
+    },
+    "featured": true,
+    "order": 2
+  },
+  {
+    "slug": "zhang-kaiwen",
+    "name": "張凱文",
+    "nameEn": "Kevin Zhang",
+    "headshotImage": "/images/talent/zhang-kaiwen/headshot.svg",
+    "heroImage": "/images/talent/zhang-kaiwen/hero.svg",
+    "biography": "張凱文，1985年出生於台中，原為職業籃球選手，因傷退役後轉型成為演員。高大挺拔的身材和硬朗的外型使他成為動作片的不二人選，同時也展現了細膩的演技功底。近年作品橫跨電影與電視，是觀眾心中的全能型演員。",
+    "height": "185cm",
+    "weight": "82kg",
+    "nationality": "台灣",
+    "birthDate": "1985-03-08",
+    "representativeWorks": [
+      { "title": "鐵拳", "type": "film", "slug": "iron-fist", "year": "2025" },
+      { "title": "繼承者們", "type": "series", "slug": "the-heirs", "year": "2025" }
+    ],
+    "galleryImages": [
+      "/images/talent/zhang-kaiwen/photo-1.svg",
+      "/images/talent/zhang-kaiwen/photo-2.svg"
+    ],
+    "featured": true,
+    "order": 3
+  },
+  {
+    "slug": "wang-junhao",
+    "name": "王俊浩",
+    "nameEn": "Junhao Wang",
+    "headshotImage": "/images/talent/wang-junhao/headshot.svg",
+    "biography": "王俊浩，1992年出生於新北，畢業於北京電影學院表演系。以沉穩內斂的演技風格獲得業界一致好評，擅長刻畫內心戲豐富的角色。",
+    "height": "178cm",
+    "weight": "72kg",
+    "nationality": "台灣",
+    "birthDate": "1992-07-19",
+    "representativeWorks": [],
+    "galleryImages": [],
+    "featured": true,
+    "order": 4
+  },
+  {
+    "slug": "liu-yating",
+    "name": "劉雅婷",
+    "nameEn": "Yating Liu",
+    "headshotImage": "/images/talent/liu-yating/headshot.svg",
+    "biography": "劉雅婷，1995年出生於台南，模特兒出身，近年轉型為演員。清新脫俗的外型與自然的演技讓她迅速竄紅，成為各大品牌爭相合作的對象。",
+    "height": "170cm",
+    "weight": "48kg",
+    "nationality": "台灣",
+    "birthDate": "1995-09-30",
+    "representativeWorks": [],
+    "galleryImages": [],
+    "featured": true,
+    "order": 5
+  },
+  {
+    "slug": "huang-zhiming",
+    "name": "黃志明",
+    "nameEn": "Zhiming Huang",
+    "headshotImage": "/images/talent/huang-zhiming/headshot.svg",
+    "biography": "黃志明，1983年出生於彰化，資深演員。從舞台劇起步，擁有超過二十年的表演經驗。以精準的角色詮釋和紮實的基本功聞名，是許多導演的首選合作對象。",
+    "height": "175cm",
+    "weight": "75kg",
+    "nationality": "台灣",
+    "birthDate": "1983-01-15",
+    "representativeWorks": [],
+    "galleryImages": [],
+    "featured": true,
+    "order": 6
+  }
+]

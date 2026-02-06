@@ -1,0 +1,26 @@
+[
+  {
+    "backgroundImage": "/images/hero/slide-1.svg",
+    "title": "時光之影",
+    "subtitle": "2025年8月 震撼上映",
+    "ctaPrimary": { "label": "了解更多", "href": "/zh-TW/films/the-shadow-of-time" },
+    "ctaSecondary": { "label": "觀看預告", "href": "https://www.youtube.com/watch?v=dQw4w9WgXcQ" },
+    "order": 1
+  },
+  {
+    "backgroundImage": "/images/hero/slide-2.svg",
+    "title": "血色山巔",
+    "subtitle": "2025年10月 即將上映",
+    "ctaPrimary": { "label": "了解更多", "href": "/zh-TW/films/crimson-peak" },
+    "ctaSecondary": { "label": "觀看預告", "href": "https://www.youtube.com/watch?v=dQw4w9WgXcQ" },
+    "order": 2
+  },
+  {
+    "backgroundImage": "/images/hero/slide-3.svg",
+    "title": "午夜之城",
+    "subtitle": "Netflix 熱播中",
+    "ctaPrimary": { "label": "了解更多", "href": "/zh-TW/series/midnight-city" },
+    "ctaSecondary": { "label": "觀看預告", "href": "https://www.youtube.com/watch?v=dQw4w9WgXcQ" },
+    "order": 3
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "slug": "the-shadow-of-time",
+    "title": "時光之影",
+    "tagline": "每一秒都是一次選擇",
+    "synopsis": "一位物理學家意外發現了時間裂縫，為了拯救摯愛，她必須穿越多重時間線，面對每一次選擇帶來的蝴蝶效應。在時間的洪流中，她逐漸明白——有些瞬間，值得用永恆來守護。",
+    "posterImage": "/images/films/the-shadow-of-time/poster.svg",
+    "heroImage": "/images/films/the-shadow-of-time/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "PG-13",
+    "genre": ["科幻", "劇情"],
+    "releaseDate": "2025-08-15",
+    "runtime": "2小時18分",
+    "cast": [
+      { "name": "林心怡", "role": "陳博士", "talentSlug": "lin-xinyi" },
+      { "name": "張凱文", "role": "李教授" }
+    ],
+    "director": "王大明",
+    "featured": true,
+    "order": 1,
+    "status": "released"
+  },
+  {
+    "slug": "crimson-peak",
+    "title": "血色山巔",
+    "tagline": "真相埋藏在最深處",
+    "synopsis": "一名記者深入偏遠山區調查連環失蹤案，卻發現整個村莊隱藏著不可告人的秘密。隨著調查深入，她發現自己也成為了獵物。一場關於生存與真相的致命追逐就此展開。",
+    "posterImage": "/images/films/crimson-peak/poster.svg",
+    "heroImage": "/images/films/crimson-peak/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "R",
+    "genre": ["驚悚", "懸疑"],
+    "releaseDate": "2025-10-31",
+    "runtime": "1小時56分",
+    "cast": [
+      { "name": "陳美玲", "role": "記者小雯", "talentSlug": "chen-meiling" },
+      { "name": "劉志偉", "role": "村長" }
+    ],
+    "director": "李安琪",
+    "featured": true,
+    "order": 2,
+    "status": "upcoming"
+  },
+  {
+    "slug": "starlight-express",
+    "title": "星光特快車",
+    "tagline": "夢想的終點站就是起點",
+    "synopsis": "在一列神秘的夜間列車上，六個陌生人各懷心事。隨著列車穿越城市的霓虹，他們的故事逐漸交織，最終發現彼此之間有著命運般的聯繫。一部溫暖而深刻的群像劇。",
+    "posterImage": "/images/films/starlight-express/poster.svg",
+    "heroImage": "/images/films/starlight-express/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "PG",
+    "genre": ["劇情", "溫馨"],
+    "releaseDate": "2025-12-25",
+    "runtime": "2小時05分",
+    "cast": [
+      { "name": "林心怡", "role": "列車長", "talentSlug": "lin-xinyi" }
+    ],
+    "director": "張藝謀",
+    "featured": true,
+    "order": 3,
+    "status": "upcoming"
+  },
+  {
+    "slug": "iron-fist",
+    "title": "鐵拳",
+    "tagline": "站起來，再戰一回",
+    "synopsis": "退役拳擊手為了女兒的醫療費用，重返擂台。面對年輕一代的挑戰者，他不僅要證明自己還能戰鬥，更要證明真正的力量來自永不放棄的心。",
+    "posterImage": "/images/films/iron-fist/poster.svg",
+    "heroImage": "/images/films/iron-fist/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "PG-13",
+    "genre": ["動作", "運動"],
+    "releaseDate": "2025-06-20",
+    "runtime": "2小時10分",
+    "cast": [
+      { "name": "張凱文", "role": "老陳" }
+    ],
+    "director": "陳國強",
+    "featured": true,
+    "order": 4,
+    "status": "released"
+  }
+]

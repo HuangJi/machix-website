@@ -1,0 +1,84 @@
+[
+  {
+    "slug": "the-shadow-of-time",
+    "title": "The Shadow of Time",
+    "tagline": "Every second is a choice",
+    "synopsis": "A physicist accidentally discovers a rift in time. To save the one she loves, she must traverse multiple timelines and face the butterfly effect of every choice. In the torrent of time, she comes to understand that some moments are worth protecting with eternity.",
+    "posterImage": "/images/films/the-shadow-of-time/poster.svg",
+    "heroImage": "/images/films/the-shadow-of-time/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "PG-13",
+    "genre": ["Sci-Fi", "Drama"],
+    "releaseDate": "2025-08-15",
+    "runtime": "2h 18m",
+    "cast": [
+      { "name": "Xinyi Lin", "role": "Dr. Chen", "talentSlug": "lin-xinyi" },
+      { "name": "Kevin Zhang", "role": "Professor Li" }
+    ],
+    "director": "Daming Wang",
+    "featured": true,
+    "order": 1,
+    "status": "released"
+  },
+  {
+    "slug": "crimson-peak",
+    "title": "Crimson Peak",
+    "tagline": "The truth is buried in the deepest place",
+    "synopsis": "A journalist ventures deep into a remote mountain village to investigate a series of disappearances, only to discover the entire community harbors a dark secret. As her investigation deepens, she finds herself becoming the hunted. A deadly chase for survival and truth begins.",
+    "posterImage": "/images/films/crimson-peak/poster.svg",
+    "heroImage": "/images/films/crimson-peak/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "R",
+    "genre": ["Thriller", "Mystery"],
+    "releaseDate": "2025-10-31",
+    "runtime": "1h 56m",
+    "cast": [
+      { "name": "Meiling Chen", "role": "Reporter Wen", "talentSlug": "chen-meiling" },
+      { "name": "Zhiwei Liu", "role": "Village Chief" }
+    ],
+    "director": "Anqi Li",
+    "featured": true,
+    "order": 2,
+    "status": "upcoming"
+  },
+  {
+    "slug": "starlight-express",
+    "title": "Starlight Express",
+    "tagline": "The last stop of dreams is where it all begins",
+    "synopsis": "On a mysterious night train, six strangers each carry their own burdens. As the train passes through neon-lit cities, their stories intertwine, and they discover they share a fateful connection. A warm and profound ensemble drama.",
+    "posterImage": "/images/films/starlight-express/poster.svg",
+    "heroImage": "/images/films/starlight-express/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "PG",
+    "genre": ["Drama", "Heartwarming"],
+    "releaseDate": "2025-12-25",
+    "runtime": "2h 05m",
+    "cast": [
+      { "name": "Xinyi Lin", "role": "Conductor", "talentSlug": "lin-xinyi" }
+    ],
+    "director": "Yimou Zhang",
+    "featured": true,
+    "order": 3,
+    "status": "upcoming"
+  },
+  {
+    "slug": "iron-fist",
+    "title": "Iron Fist",
+    "tagline": "Get up. Fight again.",
+    "synopsis": "A retired boxer returns to the ring to pay for his daughter's medical bills. Facing a new generation of challengers, he must prove not only that he can still fight, but that true strength comes from a heart that never gives up.",
+    "posterImage": "/images/films/iron-fist/poster.svg",
+    "heroImage": "/images/films/iron-fist/hero.svg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": "PG-13",
+    "genre": ["Action", "Sports"],
+    "releaseDate": "2025-06-20",
+    "runtime": "2h 10m",
+    "cast": [
+      { "name": "Kevin Zhang", "role": "Old Chen" }
+    ],
+    "director": "Guoqiang Chen",
+    "featured": true,
+    "order": 4,
+    "status": "released"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "title": "MachiX Studio",
+    "description": "MachiX Studio Official Website"
+  },
+  "nav": {
+    "films": "FILMS",
+    "series": "SERIES",
+    "talent": "TALENT"
+  },
+  "home": {
+    "featuredFilms": "Featured Films",
+    "tvSeries": "Television Series",
+    "ourTalent": "Our Talent",
+    "viewAll": "View All"
+  },
+  "buttons": {
+    "learnMore": "LEARN MORE",
+    "watchTrailer": "WATCH TRAILER",
+    "backToList": "BACK",
+    "viewAll": "VIEW ALL"
+  },
+  "film": {
+    "rated": "Rated",
+    "genre": "Genre",
+    "releaseDate": "Release Date",
+    "runtime": "Runtime",
+    "cast": "Cast",
+    "director": "Director",
+    "synopsis": "Synopsis",
+    "trailer": "Trailer",
+    "allFilms": "All Films"
+  },
+  "series": {
+    "network": "Network",
+    "seasons": "Seasons",
+    "episodes": "Episodes",
+    "premiereDate": "Premiere Date",
+    "allSeries": "All Series"
+  },
+  "talent": {
+    "height": "Height",
+    "weight": "Weight",
+    "nationality": "Nationality",
+    "birthDate": "Date of Birth",
+    "representativeWorks": "Representative Works",
+    "gallery": "Photo Gallery",
+    "biography": "Biography",
+    "allTalent": "All Talent"
+  },
+  "footer": {
+    "rights": "All Rights Reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "company": "MachiX Studio Co., Ltd.",
+    "siteLinks": "Site Map",
+    "legal": "Legal",
+    "connect": "Connect"
+  },
+  "common": {
+    "notFound": "Page Not Found",
+    "backHome": "Back to Home"
+  }
+}

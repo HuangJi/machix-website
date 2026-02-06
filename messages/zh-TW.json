@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "title": "MachiX Studio | 麻吉砥加電影",
+    "description": "麻吉砥加電影股份有限公司官方網站"
+  },
+  "nav": {
+    "films": "電影",
+    "series": "劇集",
+    "talent": "藝人"
+  },
+  "home": {
+    "featuredFilms": "精選電影",
+    "tvSeries": "電視劇集",
+    "ourTalent": "旗下藝人",
+    "viewAll": "查看全部"
+  },
+  "buttons": {
+    "learnMore": "了解更多",
+    "watchTrailer": "觀看預告",
+    "backToList": "返回列表",
+    "viewAll": "查看全部"
+  },
+  "film": {
+    "rated": "分級",
+    "genre": "類型",
+    "releaseDate": "上映日期",
+    "runtime": "片長",
+    "cast": "演員陣容",
+    "director": "導演",
+    "synopsis": "劇情簡介",
+    "trailer": "預告片",
+    "allFilms": "所有電影"
+  },
+  "series": {
+    "network": "播出平台",
+    "seasons": "季數",
+    "episodes": "集數",
+    "premiereDate": "首播日期",
+    "allSeries": "所有劇集"
+  },
+  "talent": {
+    "height": "身高",
+    "weight": "體重",
+    "nationality": "國籍",
+    "birthDate": "出生日期",
+    "representativeWorks": "代表作品",
+    "gallery": "個人照片",
+    "biography": "個人簡介",
+    "allTalent": "所有藝人"
+  },
+  "footer": {
+    "rights": "版權所有",
+    "privacy": "隱私權政策",
+    "terms": "服務條款",
+    "company": "麻吉砥加電影股份有限公司",
+    "siteLinks": "網站導覽",
+    "legal": "法律資訊",
+    "connect": "社群媒體"
+  },
+  "common": {
+    "notFound": "找不到此頁面",
+    "backHome": "返回首頁"
+  }
+}

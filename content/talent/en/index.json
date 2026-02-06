@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "lin-xinyi",
+    "name": "Xinyi Lin",
+    "nameEn": "Xinyi Lin",
+    "headshotImage": "/images/talent/lin-xinyi/headshot.svg",
+    "heroImage": "/images/talent/lin-xinyi/hero.svg",
+    "biography": "Born in 1990 in Taipei, Xinyi Lin graduated from the Department of Drama at National Taiwan University of Arts. Known for her unique acting style and profound character portrayals, she has been nominated for the Golden Bell Awards multiple times. She excels at interpreting complex female characters across genres from thriller to heartwarming drama.",
+    "height": "168cm",
+    "weight": "52kg",
+    "nationality": "Taiwanese",
+    "birthDate": "1990-05-12",
+    "representativeWorks": [
+      { "title": "The Shadow of Time", "type": "film", "slug": "the-shadow-of-time", "year": "2025" },
+      { "title": "Midnight City", "type": "series", "slug": "midnight-city", "year": "2025" },
+      { "title": "Ghost Detective", "type": "series", "slug": "ghost-detective", "year": "2025" }
+    ],
+    "galleryImages": [
+      "/images/talent/lin-xinyi/photo-1.svg",
+      "/images/talent/lin-xinyi/photo-2.svg",
+      "/images/talent/lin-xinyi/photo-3.svg"
+    ],
+    "socialMedia": {
+      "instagram": "https://instagram.com"
+    },
+    "featured": true,
+    "order": 1
+  },
+  {
+    "slug": "chen-meiling",
+    "name": "Meiling Chen",
+    "nameEn": "Meiling Chen",
+    "headshotImage": "/images/talent/chen-meiling/headshot.svg",
+    "heroImage": "/images/talent/chen-meiling/hero.svg",
+    "biography": "Born in 1988 in Kaohsiung, Meiling Chen is one of Taiwan's most acclaimed new-generation actresses. After studying at the Lee Strasberg Theatre and Film Institute in New York, she returned to Taiwan and swept multiple film festivals with her superb acting. Known for taking on diverse roles, she delivers outstanding performances in both action and art-house films.",
+    "height": "165cm",
+    "weight": "50kg",
+    "nationality": "Taiwanese",
+    "birthDate": "1988-11-23",
+    "representativeWorks": [
+      { "title": "Crimson Peak", "type": "film", "slug": "crimson-peak", "year": "2025" },
+      { "title": "Midnight City", "type": "series", "slug": "midnight-city", "year": "2025" }
+    ],
+    "galleryImages": [
+      "/images/talent/chen-meiling/photo-1.svg",
+      "/images/talent/chen-meiling/photo-2.svg"
+    ],
+    "socialMedia": {
+      "instagram": "https://instagram.com"
+    },
+    "featured": true,
+    "order": 2
+  },
+  {
+    "slug": "zhang-kaiwen",
+    "name": "Kevin Zhang",
+    "nameEn": "Kevin Zhang",
+    "headshotImage": "/images/talent/zhang-kaiwen/headshot.svg",
+    "heroImage": "/images/talent/zhang-kaiwen/hero.svg",
+    "biography": "Born in 1985 in Taichung, Kevin Zhang was a professional basketball player before transitioning to acting after an injury-related retirement. His tall, athletic build and rugged appearance make him a natural fit for action films, while he also demonstrates nuanced acting depth. His recent work spans both film and television, earning him recognition as a versatile performer.",
+    "height": "185cm",
+    "weight": "82kg",
+    "nationality": "Taiwanese",
+    "birthDate": "1985-03-08",
+    "representativeWorks": [
+      { "title": "Iron Fist", "type": "film", "slug": "iron-fist", "year": "2025" },
+      { "title": "The Heirs", "type": "series", "slug": "the-heirs", "year": "2025" }
+    ],
+    "galleryImages": [
+      "/images/talent/zhang-kaiwen/photo-1.svg",
+      "/images/talent/zhang-kaiwen/photo-2.svg"
+    ],
+    "featured": true,
+    "order": 3
+  },
+  {
+    "slug": "wang-junhao",
+    "name": "Junhao Wang",
+    "nameEn": "Junhao Wang",
+    "headshotImage": "/images/talent/wang-junhao/headshot.svg",
+    "biography": "Born in 1992 in New Taipei City, Junhao Wang graduated from Beijing Film Academy's Acting Department. Known for his understated yet powerful acting style, he has earned universal praise from the industry for his ability to portray emotionally rich characters.",
+    "height": "178cm",
+    "weight": "72kg",
+    "nationality": "Taiwanese",
+    "birthDate": "1992-07-19",
+    "representativeWorks": [],
+    "galleryImages": [],
+    "featured": true,
+    "order": 4
+  },
+  {
+    "slug": "liu-yating",
+    "name": "Yating Liu",
+    "nameEn": "Yating Liu",
+    "headshotImage": "/images/talent/liu-yating/headshot.svg",
+    "biography": "Born in 1995 in Tainan, Yating Liu began her career as a model before transitioning to acting. Her fresh appearance and natural acting talent quickly propelled her to fame, making her a sought-after collaborator for major brands.",
+    "height": "170cm",
+    "weight": "48kg",
+    "nationality": "Taiwanese",
+    "birthDate": "1995-09-30",
+    "representativeWorks": [],
+    "galleryImages": [],
+    "featured": true,
+    "order": 5
+  },
+  {
+    "slug": "huang-zhiming",
+    "name": "Zhiming Huang",
+    "nameEn": "Zhiming Huang",
+    "headshotImage": "/images/talent/huang-zhiming/headshot.svg",
+    "biography": "Born in 1983 in Changhua, Zhiming Huang is a veteran actor who started in stage drama with over twenty years of performing experience. Renowned for his precise character interpretations and solid fundamentals, he is a top choice for many directors.",
+    "height": "175cm",
+    "weight": "75kg",
+    "nationality": "Taiwanese",
+    "birthDate": "1983-01-15",
+    "representativeWorks": [],
+    "galleryImages": [],
+    "featured": true,
+    "order": 6
+  }
+]
